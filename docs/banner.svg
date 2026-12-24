@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ARA 4007 Host Wedding">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123c4a"/>
+      <stop offset="0.55" stop-color="#2e7d8c"/>
+      <stop offset="1" stop-color="#f2c6a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="32" fill="url(#g)"/>
+  <circle cx="1040" cy="60" r="150" fill="#ffffff" opacity="0.14"/>
+  <circle cx="110" cy="290" r="120" fill="#ffffff" opacity="0.12"/>
+  <text x="80" y="128" font-family="Georgia, serif" font-size="76" fill="#fff7ed">💍 ARA 4007</text>
+  <text x="84" y="198" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">Host · Wedding</text>
+  <text x="84" y="252" font-family="Arial, sans-serif" font-size="26" fill="#fff7ed">Crystal core · local-first · EN / PT-BR / ES</text>
+</svg>
